@@ -9,8 +9,8 @@
   "dependencies": [
     "bluetooth_adapters"
   ],
-  "documentation": "https://github.com/ov1d1u/qingping_alarm_clock",
-  "issue_tracker": "https://github.com/ov1d1u/qingping_alarm_clock/issues",
+  "documentation": "https://github.com/adryan16-git/qingping-alarm-clock-ha",
+  "issue_tracker": "https://github.com/adryan16-git/qingping-alarm-clock-ha/issues",
   "iot_class": "local_polling",
   "requirements": [
     "bleak>=0.17.0"
