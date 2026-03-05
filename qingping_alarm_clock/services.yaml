@@ -1,0 +1,94 @@
+set_alarm:
+  description: "Set an alarm with specified parameters."
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: qingping_alarm_clock
+    slot:
+      description: "The slot number for the alarm."
+      example: 1
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 19
+          mode: box
+    time:
+      description: "The time for the alarm in HH:MM format (seconds ignored)."
+      example: "07:30"
+      required: false
+      selector:
+        time:
+    days:
+      description: "Comma-separated list of days (mon, tue, wed, thu, fri, sat, sun)."
+      example: "mon,wed,fri"
+      required: false
+      selector:
+        text:
+    enabled:
+      description: "Whether the alarm is enabled."
+      example: true
+      required: false
+      selector:
+        boolean:
+    snooze:
+      description: "Whether the alarm has snooze enabled."
+      example: true
+      required: false
+      selector:
+        boolean:
+get_alarms:
+  description: "Get the list of alarms."
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: qingping_alarm_clock
+    only_enabled:
+      description: "Whether to only get enabled alarms."
+      example: true
+      required: false
+      selector:
+        boolean:
+delete_alarm:
+  description: "Delete an alarm."
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: qingping_alarm_clock
+    slot:
+      description: "The slot number for the alarm."
+      example: 1
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 19
+          mode: box
+set_time:
+  description: "Set the time."
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: qingping_alarm_clock
+    time:
+      description: "The time in YYYY-MM-DD HH:MM:SS format."
+      example: "2022-02-22 13:30:00"
+      required: true
+      selector:
+        datetime:
+refresh:
+  description: "Connect to the clock to refresh data."
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: qingping_alarm_clock
